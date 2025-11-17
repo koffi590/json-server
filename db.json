@@ -1,0 +1,22 @@
+{
+    "clients" : [
+        {
+            "id": 1,
+            "nom": "Alice Johnson",
+            "adresse": "123 Main St, Anytown, USA",
+            "tel": "555-1234"
+        },
+        {
+            "id": 2,
+            "nom": "Bob Smith",
+            "adresse": "456 Oak St, Sometown, USA",
+            "tel": "555-5678"
+        },
+        {
+            "id": 3,
+            "nom": "Charlie Brown",
+            "adresse": "789 Pine St, Othertown, USA",
+            "tel": "555-8765"
+        }
+    ]
+}
